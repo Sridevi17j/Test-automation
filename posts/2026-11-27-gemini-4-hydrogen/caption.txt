@@ -1,0 +1,13 @@
+Google launched Gemini 4 Hydrogen, a fast model built for coding and agentic workflows.
+
+Hydrogen supports four thinking levels and can work on its own or alongside Google’s frontier models through Orchestrator. Google says it is designed for rapid execution across coding, debugging, multimodal work, and everyday tasks.
+
+It is available in the Gemini app and Search, and for developers through the Gemini API and Vertex AI. Performance claims are Google’s own; real-world results will depend on the task and setup.
+
+Newsletter: The Rundown AI, November 26, 2026.
+Official source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+
+Would you use Hydrogen for coding or agent workflows?
+
+#AIFor2Mins #Gemini4 #GeminiHydrogen #GoogleAI #AIAgents #AIModels #CodingAgents
+
