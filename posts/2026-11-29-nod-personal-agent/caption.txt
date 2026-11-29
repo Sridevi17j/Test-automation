@@ -1,0 +1,14 @@
+n8n has released Nod, a personal agent that runs on your computer and works across apps and websites.
+
+It can read connected apps, use its own browser, handle repeating jobs, and keep working until the task is complete. You can connect OpenAI, Anthropic, Google, OpenRouter, a ChatGPT plan, or a supported local model.
+
+The important part is control. Nod asks before it sends, pays, posts, or deletes when your request did not already approve that action. It also keeps a record of app actions and model costs.
+
+Nod is free and open source under Apache 2.0. It is available as a research preview, so expect rough edges and check sensitive actions carefully.
+
+Newsletter: The Rundown AI, November 27, 2026.
+Official source: https://blog.n8n.io/meet-nod/
+
+Would you run a personal agent on your own computer?
+
+#AIFor2Mins #Nod #n8n #AIAgents #OpenSourceAI #PersonalAgent #Automation
